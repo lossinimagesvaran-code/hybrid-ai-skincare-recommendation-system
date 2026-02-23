@@ -1,0 +1,18 @@
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+myvenv/
+env/
+
+# Large model files
+*.pkl
+*.pt
+*.h5
+
+# Dataset files (if large)
+*.csv
